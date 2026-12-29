@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://www.herrmannhaus.com.br/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/hero.jpg</image:loc>
+      <image:title>Vista da montanha a partir da Herrmann Haus, pousada em Corupá/SC</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/chale_capa.jpg</image:loc>
+      <image:title>Janela triangular do Chalé Herrmann Haus com vista para as montanhas de Corupá</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/cabana_capa.jpg</image:loc>
+      <image:title>Cabana Herrmann Haus em toras de madeira, cercada por natureza em Corupá</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/tiny_capa.jpg</image:loc>
+      <image:title>Cama de casal da Tiny House Herrmann Haus com vista para a mata</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/chale_story1.jpg</image:loc>
+      <image:title>Vista da varanda do Chalé Herrmann Haus para as montanhas e a cidade de Corupá</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/cabana_gallery1.jpg</image:loc>
+      <image:title>Jantar romântico preparado para casal na Cabana Herrmann Haus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/cabana_gallery_view.jpg</image:loc>
+      <image:title>Rede com vista para a montanha na Cabana Herrmann Haus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/tiny_gallery1.jpg</image:loc>
+      <image:title>Banheiro charmoso da Tiny House Herrmann Haus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/tiny_gallery2.jpg</image:loc>
+      <image:title>Quarto aconchegante da Tiny House Herrmann Haus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/tiny_gallery3.jpg</image:loc>
+      <image:title>Cozinha compacta da Tiny House Herrmann Haus</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/christian.jpg</image:loc>
+      <image:title>Christian, anfitrião e Superhost da Herrmann Haus em Corupá/SC</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.herrmannhaus.com.br/chale</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/chale_capa.jpg</image:loc>
+      <image:title>Janela triangular do Chalé Herrmann Haus com vista para as montanhas de Corupá</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.herrmannhaus.com.br/images/chale_poster.jpg</video:thumbnail_loc>
+      <video:title>Vídeo do Chalé Herrmann Haus</video:title>
+      <video:description>Tour em vídeo pelo Chalé Herrmann Haus, pousada em Corupá/SC, com vista para as montanhas.</video:description>
+      <video:content_loc>https://www.herrmannhaus.com.br/videos/chale.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.herrmannhaus.com.br/cabana</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/cabana_capa.jpg</image:loc>
+      <image:title>Cabana Herrmann Haus em toras de madeira, cercada por natureza em Corupá</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.herrmannhaus.com.br/images/cabana_poster.jpg</video:thumbnail_loc>
+      <video:title>Vídeo da Cabana Herrmann Haus</video:title>
+      <video:description>Tour em vídeo pela Cabana Herrmann Haus, pousada em Corupá/SC, em meio à natureza.</video:description>
+      <video:content_loc>https://www.herrmannhaus.com.br/videos/cabana.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.herrmannhaus.com.br/tiny-house</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/tiny_capa.jpg</image:loc>
+      <image:title>Cama de casal da Tiny House Herrmann Haus com vista para a mata</image:title>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://www.herrmannhaus.com.br/images/tiny_poster.jpg</video:thumbnail_loc>
+      <video:title>Vídeo da Tiny House Herrmann Haus</video:title>
+      <video:description>Tour em vídeo pela Tiny House Herrmann Haus, pousada em Corupá/SC.</video:description>
+      <video:content_loc>https://www.herrmannhaus.com.br/videos/tiny.mp4</video:content_loc>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.herrmannhaus.com.br/como-chegar</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.herrmannhaus.com.br/o-que-fazer-em-corupa</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://www.herrmannhaus.com.br/images/chale_capa.jpg</image:loc>
+      <image:title>Corupá vista do alto, com a cidade no vale e as montanhas ao redor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.herrmannhaus.com.br/privacidade</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
+  </url>
+</urlset>

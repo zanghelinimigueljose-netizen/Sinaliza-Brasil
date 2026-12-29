@@ -35,6 +35,8 @@ window.HH_EN = {
  "s1l": "Three separate stays, each one just for the two of you. All with a kitchen, Wi-Fi and hot/cold air conditioning.",
  "s2": "What guests say",
  "s2l": "Reviews published on Airbnb, in the guests’ original Portuguese.",
+ "nota": "<b>211 reviews</b> on Airbnb",
+ "nota2": "Rated 5.0 for cleanliness, check-in and communication at all three stays",
  "host": "<b>Christian is your host.</b> A Superhost who has welcomed couples to Corupá for 4 years. Replies within an hour.",
  "hostb": "Message Christian",
  "s3": "Before you book",

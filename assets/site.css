@@ -115,6 +115,7 @@ p{text-wrap:pretty}
 .stay h3{font-size:1.6rem}
 .stay h3 a{text-decoration:none}
 .stay p{color:var(--creme-2);margin-top:.4rem}
+.stay .rating{color:var(--creme);margin-top:.25rem}
 .ticks{display:grid;gap:.3rem;margin:.9rem 0 1.2rem;font-size:.97rem}
 .ticks li{padding-left:1.35rem;position:relative}
 .ticks li::before{content:'';position:absolute;left:.15rem;top:.42em;width:.36em;height:.68em;border:solid var(--ouro);border-width:0 2px 2px 0;transform:rotate(42deg)}

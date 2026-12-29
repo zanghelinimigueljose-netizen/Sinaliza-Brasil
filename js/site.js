@@ -94,6 +94,7 @@
     var pic = tpl.content.firstElementChild.cloneNode(true), img = $('img', pic);
     var mine = ++turn; // só a última troca vale
     media.appendChild(pic);
+    $$('[data-cap]').forEach(function (c) { c.hidden = c.dataset.cap !== stay; });
     var show = function () {
       if (mine !== turn) { pic.remove(); return; }
       void pic.offsetWidth;

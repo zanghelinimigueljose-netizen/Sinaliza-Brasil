@@ -79,20 +79,29 @@ p{text-wrap:pretty}
 @keyframes desce{from{opacity:0;transform:translateY(-8px)}}
 
 /* abertura */
-.hero{position:relative;isolation:isolate;display:grid;align-items:end;min-height:min(calc(100svh - 68px),780px);padding-block:clamp(7rem,20vh,12rem) clamp(1.5rem,5vh,4rem);overflow:clip}
-.hero-media,.hero-media picture{position:absolute;inset:0;z-index:-1}
-.hero-media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,25,19,.12),rgba(16,25,19,.62) 46%,var(--mata) 96%)}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:64% 100%}
-.hero-media picture+picture{opacity:0;transition:opacity .45s ease}
+.hero{padding-bottom:clamp(1.5rem,5vh,3.5rem);overflow:clip}
+.hero-in{display:grid;gap:1.1rem}
+.hero-fig{order:-1;margin-inline:calc(50% - 50vw)}
+.hero-media{position:relative;aspect-ratio:3/2;overflow:clip;background:var(--musgo)}
+.hero-media picture{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-media picture+picture{opacity:0;transition:opacity .35s ease-out}
 .hero-media picture+picture.on{opacity:1}
-.hero-in{display:grid;gap:1.4rem 4rem}
-.hero h1{font-size:clamp(2.05rem,5vw,3.9rem);max-width:15ch;text-shadow:0 1px 24px rgba(16,25,19,.55)}
+.hero-fig figcaption{padding:.6rem clamp(1.15rem,4vw,2.5rem) 0;font-size:.94rem;color:var(--creme-2)}
+.hero-fig figcaption a{color:var(--creme);font-weight:600;text-underline-offset:3px;margin-right:.35rem}
+.hero h1{font-size:clamp(1.8rem,7vw,2.7rem)}
 .rating{display:flex;flex-wrap:wrap;gap:.15rem .55rem;margin-top:.8rem;font-size:.98rem}
 .rating b{font-variant-numeric:tabular-nums}
 .star{color:var(--ouro)}
 @media (min-width:900px){
-  .hero-in{grid-template-columns:1fr 410px;align-items:end}
-  .hero-media::after{background:linear-gradient(180deg,transparent 45%,rgba(16,25,19,.62) 88%,var(--mata)),linear-gradient(90deg,rgba(16,25,19,.55),transparent 65%)}
+  .hero{padding-top:clamp(1.5rem,5vh,3.5rem)}
+  .hero-in{grid-template:"t f" 1fr "b f" 1fr/minmax(0,410px) minmax(0,1fr);gap:1.6rem clamp(2rem,4vw,3.5rem)}
+  .hero-t{grid-area:t;align-self:end}
+  .hero-in .book{grid-area:b;align-self:start}
+  .hero-fig{order:0;grid-area:f;align-self:center;margin-inline:0 calc((min(100vw,1200px) - 100vw)/2 - clamp(1.15rem,4vw,2.5rem))}
+  .hero-media{border-radius:18px 0 0 18px}
+  .hero-fig figcaption{padding:.8rem 0 0}
+  .hero h1{font-size:clamp(2.1rem,3vw,2.6rem)}
 }
 
 /* caixa de reserva */

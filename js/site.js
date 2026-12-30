@@ -106,6 +106,46 @@
     if (img.decode) img.decode().then(show, show); else show();
   }
 
+  /* Rodízio: mostra as três hospedagens até a pessoa mexer na reserva ou pausar */
+  var hero = $('.hero'), radios = box ? $$('input[name=stay]', box) : [];
+  if (hero && radios.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var timer, over = false, inView = false, stopped = false;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'hero-pause';
+    hero.appendChild(btn);
+    var arm = function () {
+      clearTimeout(timer);
+      if (!stopped && !over && inView && !document.hidden) timer = setTimeout(next, 6000);
+    };
+    var labelPause = function () {
+      btn.setAttribute('aria-label', lang === 'en' ? (stopped ? 'Play photo slideshow' : 'Pause photo slideshow') : (stopped ? 'Retomar troca de fotos' : 'Pausar troca de fotos'));
+    };
+    var setStopped = function (v) {
+      stopped = v;
+      btn.classList.toggle('paused', v);
+      if (hint) hint.setAttribute('aria-live', v ? 'polite' : 'off'); // o rodízio não interrompe leitores de tela
+      labelPause();
+      arm();
+    };
+    var next = function () {
+      var i = radios.findIndex(function (r) { return r.checked; }), r = radios[(i + 1) % radios.length];
+      r.checked = true;
+      refresh();
+      swapHero(r.value);
+      arm();
+    };
+    btn.addEventListener('click', function () { setStopped(!stopped); });
+    btn.addEventListener('focus', labelPause);
+    btn.addEventListener('pointerenter', labelPause);
+    ['pointerdown', 'focusin', 'change'].forEach(function (t) { box.addEventListener(t, function () { if (!stopped) setStopped(true); }); });
+    box.addEventListener('pointerenter', function () { over = true; arm(); });
+    box.addEventListener('pointerleave', function () { over = false; arm(); });
+    document.addEventListener('visibilitychange', arm);
+    new IntersectionObserver(function (es) { inView = es[0].isIntersecting; arm(); }, { threshold: 0.6 }).observe($('.hero-media'));
+    setStopped(false);
+  }
+
   /* Barra do celular: aparece quando a caixa de reserva sai da tela */
   var bar = $('.bar'), watch = box || $('[data-bar-after]');
   if (bar && watch && 'IntersectionObserver' in window) {

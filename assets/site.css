@@ -86,9 +86,12 @@ p{text-wrap:pretty}
 .hero-media img{width:100%;height:100%;object-fit:cover}
 .hero-media img[src*=cabana]{object-position:58% 50%}
 .hero-media img[src*=tiny]{object-position:30% 45%}
-.hero-media img[src*=chale]{object-position:86% 50%}
+.hero-media img[src*=chale]{object-position:48% 0}
 .hero-media picture+picture{opacity:0;transition:opacity .45s ease}
 .hero-media picture+picture.on{opacity:1}
+.hero-pause{position:absolute;top:.8rem;right:.8rem;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(16,25,19,.66)}
+.hero-pause::before{content:'';width:12px;height:14px;border-inline:4px solid var(--creme)}
+.hero-pause.paused::before{width:0;height:0;margin-left:3px;border:solid transparent;border-width:8px 0 8px 13px;border-left-color:var(--creme)}
 .hero-in{display:grid;gap:1.2rem 4rem}
 .hero h1{font-size:clamp(2rem,5vw,3.9rem);max-width:15ch;text-shadow:0 1px 24px rgba(16,25,19,.6)}
 .rating{display:flex;flex-wrap:wrap;gap:.15rem .55rem;margin-top:.8rem;font-size:.98rem}
@@ -99,7 +102,7 @@ p{text-wrap:pretty}
   .hero-media{inset:0;height:auto}
   .hero-media::after{background:linear-gradient(180deg,transparent 48%,rgba(16,25,19,.55) 74%,var(--mata) 99%),radial-gradient(ellipse 62% 62% at 12% 88%,rgba(16,25,19,.72),transparent)}
   .hero h1{font-size:clamp(2.4rem,3.7vw,3.35rem);max-width:none}
-  .hero-media img[src*=chale]{object-position:50% 100%}
+  .hero-media img[src*=chale]{object-position:50% 0}
   .hero-media img[src*=cabana]{object-position:50% 70%}
   .hero-media img[src*=tiny]{object-position:50% 74%}
   .hero-in{grid-template-columns:1fr 390px;align-items:end}
@@ -304,4 +307,4 @@ dialog::backdrop{background:rgba(8,13,10,.93)}
   *,*::before,*::after{transition:none!important;animation:none!important}
   @view-transition{navigation:none}
 }
-@media (min-width:1600px){.hero{min-height:clamp(560px,calc(100svh - 68px),940px)}.hero-media img[src*=chale]{object-position:50% 62%}}
+@media (min-width:1600px){.hero{min-height:clamp(560px,calc(100svh - 68px),940px)}.hero-media img[src*=chale]{object-position:50% 40%}}
